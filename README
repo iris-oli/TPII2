@@ -1,0 +1,36 @@
+Ìris Oliveira santos
+# Projeto: Factory Method - Pessoas FATEC
+
+## 📌 Descrição
+
+Este projeto implementa o padrão de projeto **Factory Method** para criar diferentes tipos de pessoas dentro da FATEC Diadema.
+
+O sistema recebe o nome e o cargo da pessoa e, com base nisso, cria automaticamente o objeto correspondente:
+
+* Aluno (nível 0)
+* Administrativo (nível 1)
+* Professor (nível 2)
+* Visitante (nível 3)
+
+## ⚙️ Funcionamento
+
+Uma fábrica (`FabricaPessoa`) é responsável por criar os objetos corretos de acordo com o tipo informado.
+Cada tipo de pessoa possui um nível e uma permissão diferente.
+
+## ▶️ Execução
+
+Ao executar o programa, ele cria algumas pessoas e exibe no console:
+
+* Nome
+* Cargo
+* Permissão
+
+## ✅ Exemplo de saída
+
+Íris - Aluno (nível 0) - Permissão: Acesso básico
+João - Professor (nível 2) - Permissão: Acesso avançado
+
+## 🧠 Conceito aplicado
+
+* Padrão de Projeto: **Factory Method**
+* Objetivo: Separar a criação dos objetos da sua utilização
